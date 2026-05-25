@@ -1,0 +1,8 @@
+{
+  "templateFolder": "模板",
+  "dailyNotes": true,
+  "dailyNoteFolder": "日记",
+  "dailyNoteFormat": "YYYY-MM-DD",
+  "newFileLocation": "current",
+  "attachmentFolderPath": "附件"
+}
